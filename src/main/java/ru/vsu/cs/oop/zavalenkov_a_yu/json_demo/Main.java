@@ -1,0 +1,8 @@
+package ru.vsu.cs.oop.zavalenkov_a_yu.json_demo;
+
+//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
+// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+public class Main {
+    static void main() {
+    }
+}
